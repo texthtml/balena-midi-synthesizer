@@ -3,7 +3,7 @@ version: "2"
 services:
   audio:
     restart: always
-    image: balenablocks/audio
+    image: balenablocks/audio:latest@sha256:de007b0f5f5a44b69e228a582c01b2e8b92658388401f278656094ff8886e616
     privileged: true
     labels:
       io.balena.features.dbus: 1
@@ -27,13 +27,13 @@ services:
 
   autoconnect:
     restart: always
-    image: texthtml/midi-synthesizer-autoconnect
+    image: texthtml/midi-synthesizer-autoconnect:latest@sha256:c2ad93a9c77a6ec31152eebf59b358f0d42b78d25ac178c45ec50ebb89b7c210
     privileged: true
     network_mode: none
 
   webui:
     restart: always
-    image: texthtml/fluidsynth-webapp
+    image: texthtml/fluidsynth-webapp:latest@sha256:27ddd273cddaacbf4fcd804954dd03e37250ba1b06366630ea3bdee7c8f27d60
     environment:
       FLUIDSYNTH_HOST: fluidsynth
       FLUIDSYNTH_PORT: 9988
