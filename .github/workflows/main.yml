@@ -22,7 +22,7 @@ jobs:
           unzip balena-cli.zip
         env:
           # renovate: datasource=github-releases depName=balena-io/balena-cli
-          BALENA_VERSION: v26.3.4
+          BALENA_VERSION: v26.3.5
 
       - name: login to balena
         run: balena-cli/balena login --token "$BALENA_API_KEY"
