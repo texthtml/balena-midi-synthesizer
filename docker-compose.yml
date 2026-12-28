@@ -27,7 +27,7 @@ services:
 
   autoconnect:
     restart: always
-    image: texthtml/midi-synthesizer-autoconnect:latest@sha256:45dbd13d1054216750311d190d44cb3d66729dd6b21e726738c7093ae515e2bc
+    image: texthtml/midi-synthesizer-autoconnect:latest@sha256:b826e0ead2c629788459fd18e7cbf534c5cf102fc05ee28e8010c8cdddc6802f
     privileged: true
     network_mode: none
 
